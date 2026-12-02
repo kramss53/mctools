@@ -1,0 +1,18 @@
+
+{
+    "server": {
+        "ip": "139.59.99.245",
+        "port": 22,
+        "max_bots": 10000
+    },
+    "security": {
+        "api_key": "GoodL7-K3y-2024-S3cr3t",
+        "admin_only": true,
+        "whitelist_ips": ["127.0.0.1"]
+    },
+    "attack": {
+        "default_duration": 60,
+        "default_threads": 100,
+        "max_requests": 1000000
+    }
+}
